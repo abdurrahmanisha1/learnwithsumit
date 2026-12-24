@@ -74,11 +74,11 @@ I'm Sumit, a Full Stack Web Application Developer from <img src="assets/banglade
 ### 📺 &emsp;Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [94% Bots Hit My Django App: Auth, Voting, Tests &amp; Coolify VPS Deploy](https://www.youtube.com/watch?v=8dLCa8m6AbY)
 - [AI Coding-এর সবচেয়ে বড় অন্ধকার দিক! &lpar;যা কেউ বলছে না&rpar;](https://www.youtube.com/watch?v=cQdYOP1rvXo)
 - [Django Crash Course &lpar;2026&rpar; for Beginners - Build &amp; Deploy a Real Python Web App](https://www.youtube.com/watch?v=lA6G69QMNi8)
 - [LangChain Crash Course: Build a Generative UI AI Agent with MCP](https://www.youtube.com/watch?v=ooq1k_y_Zco)
 - [How to Build a Website, App &amp; Admin Panel with AI for $35 | VibeStudio by Vibe96](https://www.youtube.com/watch?v=_VUs1Q0GECE)
-- [Vercel AI SDK Crash Course: Build a Next.js AI Agent from Scratch](https://www.youtube.com/watch?v=obim9ba6Vmg)
 <!-- YOUTUBE:END -->
 
 #### Business
